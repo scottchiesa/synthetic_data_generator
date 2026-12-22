@@ -107,6 +107,6 @@ seed        <- 13327
 
 ### Original paper describing synthpop package can be found at https://doi.org/10.18637/jss.v074.i11.
 
-### Script contained here based in part on guidelines published by Major-Smith et al. 2024 Wellcome Open Res 9:57.
+### Script contained here based in part on guidelines published at https://doi.org/10.12688/wellcomeopenres.20530.2.
 
-### 
+ 
