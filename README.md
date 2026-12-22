@@ -102,6 +102,7 @@ max_text_levels <- 20
 seed        <- 13327
 
 
+
 ### Further information on synthpop package can be found at https://synthpop.org.uk/index.html.
 
 ### Original paper describing synthpop package can be found at https://doi.org/10.18637/jss.v074.i11.
