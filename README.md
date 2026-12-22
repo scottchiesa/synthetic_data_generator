@@ -4,22 +4,22 @@
 
 ## These scripts are a work in progress but in theory do the following:
 
-- Takes a list of raw variables in R, Stata, or csv format that an approved user has in an existing cohort dataset 
+- Take a list of raw variables in R, Stata, or csv format that an approved user has in an existing cohort dataset 
 
-- Modifies data types such as categories, dates, text, etc to necessary format
+- Modify data types such as categories, dates, text, etc to necessary format
 
-- Synthesises replacements for all values whilst maintaining underlying data structure using the R package Synthpop
+- Synthesise replacements for all values whilst maintaining underlying data structure using the R package Synthpop
 
-- Runs checks to ensure no identifiable data carried over
+- Run checks to ensure no identifiable data carried over
 
-- Creates histograms and calculates S_pSMEs to check comparability between real and synthetic data
+- Create histograms and calculates S_pSMEs to check comparability between real and synthetic data
 
-- Saves new synthetic dataset as R/Stata/CSV files
+- Save new synthetic dataset as R/Stata/CSV files
 
 ###############################################################################
 
 
-- The script handles numeric, categorical, date and short text (category) variables.
+- The scripts handle numeric, categorical, date, and short text variables.
 
 - Free text and other text with many different values is refused, however, as otherwise synthpop would copy real participants' text into the synthetic data.
 
@@ -29,6 +29,9 @@
 ###############################################################################
 
 ## User Inputs
+
+
+Enter your project-specific filepaths and other conditions in lines 28 - 58 of the Rscript. See below for a description of what each does.
 
 
 ### Set conditions and filepaths
